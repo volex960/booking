@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ديمو تفاعلي — صالون لوميير</title>
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/dash.css">
+<style>
+.demo-wrap{min-height:100vh;background:linear-gradient(160deg,#2a1a2f,#3d2742);padding:40px 20px;display:grid;place-items:center}
+.demo-card{background:var(--surface);border-radius:22px;padding:30px;width:min(100%,720px);box-shadow:var(--shadow)}
+.demo-card h1{font-family:var(--display);font-size:26px}
+.demo-card>p{color:var(--muted);font-size:14px;margin-top:6px}
+.hcard{display:flex;gap:14px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:14px;flex-wrap:wrap}
+.hcard__ico{width:40px;height:40px;border-radius:50%;background:var(--rose-soft);color:var(--rose-2);display:grid;place-items:center;font-weight:800;flex:none}
+.hcard b{display:block;font-size:15.5px}
+.hcard small{display:block;color:var(--muted);font-size:12.5px}
+.hcard code{display:inline-block;margin-top:6px;background:var(--bg);border-radius:8px;padding:4px 9px;font-size:12.5px;direction:ltr}
+.hcard .btn{margin-inline-start:auto}
+</style>
+</head>
+<body>
+<div class="demo-wrap"><div class="demo-card">
+  <h1>قالب موقع حجز — صالون لوميير</h1>
+  <p>جرّب اللوحة كما تراها مديرة الصالون، ثم بوابة العميلة. كل البيانات وهمية وتُحفظ في هذا المتصفح فقط.</p>
+  <div class="hcard">
+    <span class="hcard__ico">١</span>
+    <div><b>لوحة المواعيد</b><small>جدول اليوم، الحجوزات، الأخصائيات</small><code>admin@demo.com / demo1234</code></div>
+    <button class="btn btn--primary btn--sm" type="button" data-login="admin">دخول</button>
+  </div>
+  <div class="hcard">
+    <span class="hcard__ico">٢</span>
+    <div><b>بوابة العميلة</b><small>موعدك القادم، سجلك، نقاطك</small><code>client@demo.com / demo1234</code></div>
+    <button class="btn btn--primary btn--sm" type="button" data-login="client">دخول</button>
+  </div>
+  <div class="hcard">
+    <span class="hcard__ico">٣</span>
+    <div><b>موقع الصالون</b><small>الرئيسية، الخدمات، الفريق، الحجز</small></div>
+    <a class="btn btn--ghost btn--sm" href="../index.html">معاينة</a>
+  </div>
+  <p style="color:var(--muted);font-size:12.5px;text-align:center;margin-top:16px">بيانات الدخول ثابتة في نسخة الديمو فقط. الدخول بدون جلسة يعيدك إلى هذه الصفحة.</p>
+</div></div>
+<script src="../assets/js/dash.js"></script>
+</body>
+</html>
